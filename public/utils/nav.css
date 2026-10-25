@@ -1,0 +1,26 @@
+.navbutton {
+    flex: 1;
+    height: 40px;
+    font-size: 20px;
+    margin: 0 5px;
+    border: 3px black solid;
+    border-radius: 5px;
+    color: black;
+    background-color: rgb(198, 198, 198);
+}
+.navbutton:hover {
+    border-color: red;
+    cursor: pointer;
+}
+
+.navbutton:disabled {
+    border-color: blue;
+    cursor: default;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}

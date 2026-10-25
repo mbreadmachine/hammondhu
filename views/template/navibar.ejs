@@ -1,23 +1,26 @@
+<head>
+    <link rel="stylesheet" href="default.css">
+</head>
 <nav>
-    <button onclick="page('home')"
+    <button class="navbutton" onclick="page('home')"
     <% if (selected == "home") {%>
         <%= "disabled" %>
     <% } %>
     >Főoldal</button>
 
-    <button onclick="page('desi')"
+    <button class="navbutton" onclick="page('desi')"
     <% if (selected == "desi") {%>
         <%= "disabled" %>
     <% } %>
     >DESIAUTÓ</button>
 
-    <button onclick="page('music')"
+    <button class="navbutton" onclick="page('music')"
     <% if (selected == "music") {%>
         <%= "disabled" %>
     <% } %>
     >Zene</button>
 
-    <button onclick="page('pics')"
+    <button class="navbutton" onclick="page('pics')"
     <% if (selected == "pics") {%>
         <%= "disabled" %>
     <% } %>

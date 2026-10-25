@@ -4,10 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>hamond legjobb weboldal!!!444!!</title>
-    
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
     <%- include("template/navibar", {selected: "home"}) %>
     <h1>Üdvözöllek a hammond.hu-n!</h1>
+    <div class="clickersection">
+        <div>
+            <h2>Hammond clicker</h2>
+            <button class="clicker" id="hclicker">HAMMOND!!!!!</button>
+            <p class="clicks">Kattintások: <span id="count">0</span></p>
+        </div>
+    </div>
+    <script>
+        let clicker = document.getElementById("hclicker")
+        let countElem = document.getElementById("count")
+        let count = 0
+        clicker.addEventListener("click", ()=> {
+            let hammond = new Audio("./Hammond.m4a")
+            hammond.play()
+            count++
+            countElem.innerText = count
+        })
+    </script>
 </body>
 </html>
