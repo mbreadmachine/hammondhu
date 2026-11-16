@@ -8,7 +8,11 @@ app.get("/", (req, res) => {
     res.render("index", { title: "geforce" })
 })
 
-app.get("/desiauto", (req, res) => {
+app.get("/games", (req, res) => {
+    res.render("games")
+})
+
+app.get("/games/desi", (req, res) => {
     res.render("desi")
 })
 

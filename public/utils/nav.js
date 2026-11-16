@@ -1,6 +1,6 @@
 const navs = {
     "home": "/",
-    "desi": "/desiauto",
+    "games": "/games",
     "music": "/music",
     "pics": "/pics"
 }
