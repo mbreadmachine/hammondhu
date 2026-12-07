@@ -16,6 +16,10 @@ app.get("/games/desi", (req, res) => {
     res.render("desi")
 })
 
+app.get("/games/backhand", (req, res) => {
+    res.render("backhand")
+})
+
 app.listen(6969, () => {
     console.log("Elindult a hammond szerver")
 })
